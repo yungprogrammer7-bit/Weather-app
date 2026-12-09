@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climora | Weather</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="clear-day">
+<div class="shell">
+  <aside class="side">
+    <div class="logo"><span id="logoMark"></span>Climora</div>
+    <nav id="nav" aria-label="Sections"></nav>
+  </aside>
+  <div class="main">
+    <header class="bar">
+      <div class="loc"><span class="pin" id="pin"></span><span id="locName">Weather</span><button id="fav" type="button" hidden></button></div>
+      <form id="form" class="search" role="search" autocomplete="off">
+        <label for="q" class="sr">Search for a city</label>
+        <input id="q" type="search" placeholder="Search city" required>
+        <button type="submit" id="sbtn" aria-label="Search"></button>
+        <ul id="sugg" class="sugg" hidden></ul>
+      </form>
+      <div class="tabs" id="tabs" role="group" aria-label="Forecast range">
+        <button type="button" data-tab="day">Daily</button>
+        <button type="button" data-tab="week">Weekly</button>
+        <button type="button" data-tab="ext">16 days</button>
+      </div>
+      <div class="tools">
+        <button type="button" id="mode" class="pill"></button>
+        <button type="button" id="unit" class="pill"></button>
+        <div class="bellwrap">
+          <button type="button" id="bell" class="round" aria-label="Weather alerts"><i id="badge" hidden></i></button>
+          <div id="alerts" class="alerts" hidden></div>
+        </div>
+      </div>
+    </header>
+    <section id="state" class="state" aria-live="polite"></section>
+    <section id="view" hidden></section>
+  </div>
+</div>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
